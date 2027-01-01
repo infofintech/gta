@@ -1,38 +1,56 @@
 {
-   "iv": {
-        "title": "GTA IV (Liberty City)",
+    "iv": {
+        "title": "GTA IV (RAGE ERB2)",
         "language": {
-            "RU": "GTA IV (Либерти-Сити)"
+            "CY": "ΓΤΑ 4 (RAGE ERB2)",
+            "GR": "ΓΤΑ 4 (RAGE ERB2)",
+            "RU": "ГТА 4 (RAGE ERB2)",
+            "UA": "ГТА 4 (RAGE ERB2)"
         }
     },
     "lc": {
-        "title": "GTA III (Liberty City)",
+        "title": "GTA III (RenderWare 3.3.0.2)",
         "language": {
-            "RU": "GTA III (Либерти-Сити)"
+            "CY": "ΓΤΑ 3 (RenderWare 3.3.0.2)",
+            "GR": "ΓΤΑ 3 (RenderWare 3.3.0.2)",
+            "RU": "ГТА 3 (RenderWare 3.3.0.2)",
+            "UA": "ГТА 3 (RenderWare 3.3.0.2)"
         }
     },
     "sa": {
-        "title": "GTA: San Andreas (San Andreas)",
+        "title": "GTA: San Andreas (RenderWare 3.6.0.3)",
         "language": {
-            "RU": "GTA: San Andreas (Сан-Андреас)"
+            "CY": "ΓΤΑ: Σαν Αντρέας (RenderWare 3.6.0.3)",
+            "GR": "ΓΤΑ: Σαν Αντρέας (RenderWare 3.6.0.3)",
+            "RU": "ГТА: Сан-Андреас (RenderWare 3.6.0.3)",
+            "UA": "ГТА: Сан-Андреас (RenderWare 3.6.0.3)"
         }
     },
     "v": {
-        "title": "GTA V (San Andreas)",
+        "title": "GTA V (RAGE ERB3)",
         "language": {
-            "RU": "GTA V (Сан-Андреас)"
+            "CY": "ΓΤΑ 5 (RAGE ERB3)",
+            "GR": "ΓΤΑ 5 (RAGE ERB3)",
+            "RU": "ГТА 5 (RAGE ERB3)",
+            "UA": "ГТА 5 (RAGE ERB3)"
         }
     },
     "vc": {
-        "title": "GTA: Vice City (Vice City)",
+        "title": "GTA: Vice City (RenderWare 3.4.0.3)",
         "language": {
-            "RU": "GTA: Vice City (Вайс-Сити)"
+            "CY": "ΓΤΑ: Βάις Σίτι (RenderWare 3.4.0.3)",
+            "GR": "ΓΤΑ: Βάις Σίτι (RenderWare 3.4.0.3)",
+            "RU": "ГТА: Вайс-Сити (RenderWare 3.4.0.3)",
+            "UA": "ГТА: Вайс-Сіті (RenderWare 3.4.0.3)"
         }
     },
     "vi": {
-        "title": "GTA VI (Vice City)",
+        "title": "GTA VI (RAGE ERB5)",
         "language": {
-            "RU": "GTA VI (Вайс-Сити)"
+            "CY": "ΓΤΑ 6 (RAGE ERB5)",
+            "GR": "ΓΤΑ 6 (RAGE ERB5)",
+            "RU": "ГТА 6 (RAGE ERB5)",
+            "UA": "ГТА 6 (RAGE ERB5)"
         }
     }
 }
